@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Costos y Precio de Venta</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="calculator-container">
+        <div class="header">
+            <h1>Calculadora de Precios</h1>
+            <p>Ingresa tus costos y el margen de ganancia deseado para obtener tu precio de venta sugerido.</p>
+        </div>
+        
+        <div class="form-group">
+            <label for="costo-mercaderia">Costo de Mercadería ($)</label>
+            <input type="number" id="costo-mercaderia" placeholder="Ej. 1500" min="0" step="0.01">
+        </div>
+
+        <div class="form-group">
+            <label for="costo-transporte">Costo de Transporte ($)</label>
+            <input type="number" id="costo-transporte" placeholder="Ej. 200" min="0" step="0.01">
+        </div>
+
+        <div class="form-group">
+            <label for="costo-empaque">Costo de Empaque ($)</label>
+            <input type="number" id="costo-empaque" placeholder="Ej. 50" min="0" step="0.01">
+        </div>
+
+        <div class="form-group">
+            <label for="otros-costos">Otros Costos ($)</label>
+            <input type="number" id="otros-costos" placeholder="Ej. 100" min="0" step="0.01">
+        </div>
+
+        <div class="form-group margin-group">
+            <label for="margen-ganancia">Margen de Ganancia Deseado (%)</label>
+            <input type="number" id="margen-ganancia" placeholder="Ej. 30" min="0" max="100" step="0.1">
+        </div>
+
+        <div class="results-container">
+            <div class="result-item">
+                <span>Costo Total:</span>
+                <span id="costo-total" class="amount">$0.00</span>
+            </div>
+            <div class="result-item profit">
+                <span>Ganancia Neta:</span>
+                <span id="ganancia-neta" class="amount profit-amount">$0.00</span>
+            </div>
+            <div class="result-item highlight">
+                <span>Precio de Venta Sugerido:</span>
+                <span id="precio-venta" class="amount highlight-amount">$0.00</span>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
